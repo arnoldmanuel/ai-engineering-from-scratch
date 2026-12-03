@@ -40,5 +40,6 @@
 |------|--------|------|------|
 | 2026-12-02 | 00-01 Dev Environment | — | Completed |
 | 2026-12-02 | 00-02 Git & Collaboration | — | Completed |
+| 2026-12-03 | 00-03 GPU Setup & Cloud | — | Completed; Mac M4 uses MPS, CUDA checked on Colab T4 |
 
 ## Review queue
