@@ -41,5 +41,7 @@
 | 2026-12-02 | 00-01 Dev Environment | — | Completed |
 | 2026-12-02 | 00-02 Git & Collaboration | — | Completed |
 | 2026-12-03 | 00-03 GPU Setup & Cloud | — | Completed; Mac M4 uses MPS, CUDA checked on Colab T4 |
+| 2026-12-08 | 00-04 APIs & Keys | — | Completed; first Claude call via SDK in scratch/00-04-sdks, key loaded from .env |
+| 2026-12-08 | 00-05 Jupyter Notebooks | — | Completed; per-project JupyterLab via `uv add --dev jupyterlab` in scratch/00-05-jupyter |
 
 ## Review queue
